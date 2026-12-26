@@ -1,103 +1,59 @@
 <div align="center">
-<img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" style="width: 100%" />
-</div>  
-  
-
-### <div align="center">- Working on Anorium (full-stack anime & media streaming platform)</div>  
-  
-
-- - Focusing on smooth UI mechanics, media streaming pipelines, and PostgreSQL architecture  
-  
-
-- - Open to chatting about React, Node.js, Python, C#, or weird edge-case bugs  
-  
-
-- - Usually tweaking CSS transitions at 3 AM until they feel right  
-  
-
-- Having an Autistic and ADHD brain means that sometimes there is a hyper-focus for example 4 hours on aligning one pixel.  
-  
-
-<br/>  
-
-
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
-
-
-
-### Frontend  
-<div align="center">  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.tailwindcss.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tailwindcss.svg" alt="Tailwind CSS" height="50" /></a>  
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:111827,50:243b64,100:6366a0&height=190&section=header&text=itzw4yx&fontSize=54&fontColor=f1f5ff" alt="itzw4yx banner" />
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=900&color=8DA9F5&center=true&vCenter=true&width=580&lines=Junior+Developer;Web+%26+Desktop+Development;Interface+Design+Enthusiast" alt="Development focus" />
 </div>
 
-</td><td valign="top" width="33%">
+## About
 
+<table>
+<tr>
+<td width="58%" valign="middle">
+<b>Hi, I'm itzw4yx, a junior developer.</b>
+<ul>
+  <li>Learning web and desktop application development.</li>
+  <li>Interested in clean interfaces and smooth UI interactions.</li>
+  <li>Exploring backend development and databases.</li>
+  <li>Always refining the little details in my projects.</li>
+</ul>
+</td>
+<td width="42%" align="center" valign="middle">
+  <a href="https://media1.tenor.com/m/syr0thZvyWQAAAAd/ryo-ryo-yamada.gif"><img src="https://media1.tenor.com/m/syr0thZvyWQAAAAd/ryo-ryo-yamada.gif" width="220" height="220" alt="Ryo Yamada animation" /></a>
+</td>
+</tr>
+</table>
 
+## Technology stack
 
-### Backend  
-<div align="center">  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>  
-<a href="https://expressjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/express-original-wordmark.svg" alt="Express.js" height="50" /></a>  
-<a href="https://www.postgresql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="50" /></a>  
-<a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/csharp-original.svg" alt="C#" height="50" /></a>  
-<a href="https://www.rust-lang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/rust-plain.svg" alt="Rust" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-</div>
-
-</td><td valign="top" width="33%">
-
-
-
-### DevOps  
-<div align="center">  
-<a href="https://kubernetes.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kubernetes-icon.svg" alt="Kubernetes" height="50" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-</div>
-
-</td></tr></table>  
-
-<br/>  
-
-
-## Connect with me  
 <div align="center">
-<a href="https://github.com/itzw4yx" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/1taety6" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>  
-</div>  
-  
+<table>
+<tr>
+<td width="50%" align="center"><b>Frontend</b><br><br>
+<img src="https://skillicons.dev/icons?i=react,html,js,tailwind&theme=dark" alt="React, HTML, JavaScript, Tailwind CSS" />
+<br>React · HTML5 · JavaScript · Tailwind CSS
+</td>
+<td width="50%" align="center"><b>Backend</b><br><br>
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,cs&theme=dark" alt="Node.js, Express, PostgreSQL, C#" />
+<br>Node.js · Express · PostgreSQL · C#
+</td>
+</tr>
+<tr>
+<td align="center"><b>Languages</b><br><br>
+<img src="https://skillicons.dev/icons?i=rust,py&theme=dark" alt="Rust and Python" />
+<br>Rust · Python
+</td>
+<td align="center"><b>Infrastructure</b><br><br>
+<img src="https://skillicons.dev/icons?i=git,k8s&theme=dark" alt="Git and Kubernetes" />
+<br>Git · Kubernetes
+</td>
+</tr>
+</table>
+</div>
 
-<br/>  
-
-
-## Github Stats  
-  
-
-<br/>  
-
-
-## Recent Blog Posts  
-  
-
-<br/>  
-
-<div align="center"><img src="[[https://github.com/kittinan/spotify-github-profile][https://spotify-github-profile.vercel.app/api/view.svg?uid=31lbyljbum4mbddf7hs4y6cvbagq&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=true&bar_color=ffffff&bar_color_cover=true" /></div>  
-
-<br/>  
-
-  
-
-<br/>  
-
-
-<br />
-
-----
-<div align="center">Generated using <a href="https://profilinator.rishav.dev/" target="_blank">Github Profilinator</a></div>
+<div align="center">
+  <img src="assets/signal.gif" width="360" alt="Animated signal" />
+  <br><br>
+  <a href="https://github.com/itzw4yx"><img src="https://img.shields.io/badge/GitHub-itzw4yx-243b64?style=for-the-badge&logo=github&logoColor=white&labelColor=111827" alt="GitHub profile" /></a>
+  <br><br>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:243b64,100:6366a0&height=12&section=footer" alt="" />
+</div>
