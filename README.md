@@ -1,49 +1,42 @@
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
-</div>
+# itzw4yx
+
+**Software & Web Developer** — *building desktop apps, web stuff, and occasionally over-engineering simple things at 3 AM.*
 
 ---
 
-### ▸ Hakkımda
-* **Odak Alanları:** Masaüstü yazılımları, backend sistemleri ve modern web arayüzleri.
-* **Geliştirme Yaklaşımı:** Kod yazma, hata ayıklama ve problem çözme süreçlerinde yapay zeka araçlarını aktif olarak kullanarak hızlı ve düzenli projeler geliştiriyorum.
-* **Aktif Projeler:** Anorium ve Photo-Founder.
+### ▸ About Me
+* **What I Do:** I write code in **Python**, **C#**, and **JavaScript** (plus HTML/CSS to make things look actually decent).
+* **How I Work:** Hyper-focused on clean logic, weird edge cases, and building tools that work smoothly. I use AI assistants to speed up boring boilerplate so I can focus on the actual architecture.
+* **Current Status:** Debugging something that worked 5 minutes ago. Currently building **Anorium** and **Photo-Founder**.
 
 ---
 
-### ▸ Teknolojiler ve Araçlar
+### ▸ Tech Stack & Tools
 
-<div align="left">
-  <img src="https://skillicons.dev" alt="Tech Stack" />
-</div>
-
-<br/>
-
-* **Programlama ve Web:** Python, C#, JavaScript, HTML5, CSS3
-* **AI Destekli İş Akışı:** OpenAI Codex, ChatGPT (Kod üretimi, analiz ve dokümantasyon)
-* **Geliştirme Ortamı:** VS Code, Visual Studio, Git, GitHub
+<p align="left">
+  <img src="https://githubusercontent.com" alt="python" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="csharp" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="javascript" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="html5" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="css3" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="vscode" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="visualstudio" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="git" width="40" height="40"/>
+</p>
 
 ---
 
-### ▸ Öne Çıkan Projeler
+### ▸ Projects
 
 #### ▪ Anorium
-* **Açıklama:** [Buraya projenin ne işe yaradığını 1 cümleyle yaz]
-* **Teknolojiler:** Python / C# / Web
+* `[Write 1 short sentence about what Anorium does]`
+* **Stack:** `Python` `C#` `Web`
 
 #### ▪ Photo-Founder
-* **Açıklama:** [Buraya projenin ne işe yaradığını 1 cümleyle yaz]
-* **Teknolojiler:** Python
+* `[Write 1 short sentence about what Photo-Founder does]`
+* **Stack:** `Python`
 
 ---
 
-### ▸ GitHub İstatistikleri
-
-<div align="center">
-  <img height="165em" src="https://vercel.app" />
-  <img height="165em" src="https://vercel.app" />
-</div>
-
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
-</div>
+### ▸ Find Me
+* **Discord:** `itzw4yx` (or check my server link on the left)
