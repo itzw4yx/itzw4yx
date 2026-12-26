@@ -43,4 +43,8 @@ Software & Web Developer — building desktop apps, web stuff, and occasionally 
 
 <div align="center">
 
+<br/><br/>
+
+[![](https://komarev.com/ghpvc/?username=itzw4yx&icon=0&color=0)](https://visitcount.itsvg.in)
+
 </div>
