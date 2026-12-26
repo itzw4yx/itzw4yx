@@ -6,22 +6,23 @@
 
 ## About
 
-<table>
+<div align="center">
+<table align="center">
 <tr>
-<td width="58%" valign="middle">
+<td width="350" align="center" valign="middle">
 <b>Hi, I'm itzw4yx, a junior developer.</b>
-<ul>
-  <li>Learning web and desktop application development.</li>
-  <li>Interested in clean interfaces and smooth UI interactions.</li>
-  <li>Exploring backend development and databases.</li>
-  <li>Always refining the little details in my projects.</li>
-</ul>
+<br><br>
+Learning web and desktop development.<br>
+Exploring clean interfaces and smooth UI.<br>
+Studying backend systems and databases.<br>
+Refining the details in my projects.
 </td>
-<td width="42%" align="center" valign="middle">
+<td width="220" align="center" valign="middle">
   <a href="https://media1.tenor.com/m/syr0thZvyWQAAAAd/ryo-ryo-yamada.gif"><img src="https://media1.tenor.com/m/syr0thZvyWQAAAAd/ryo-ryo-yamada.gif" width="220" height="220" alt="Ryo Yamada animation" /></a>
 </td>
 </tr>
 </table>
+</div>
 
 ## Technology stack
 
