@@ -1,7 +1,5 @@
 <div align="center">
-  <img width="100%" src="assets/profile-banner.svg" alt="itzw4yx banner" />
-  <br>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=900&color=8DA9F5&center=true&vCenter=true&width=580&lines=Junior+Developer;Web+%26+Desktop+Development;Interface+Design+Enthusiast" alt="Development focus" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:111827,50:243b64,100:6366a0&height=190&section=header&text=itzw4yx&fontSize=54&fontColor=ffffff&animation=fadeIn" alt="itzw4yx banner" />
 </div>
 
 ## About
