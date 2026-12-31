@@ -40,7 +40,6 @@ A junior developer who cares about how software<br>
 </table>
 
 <br>
-<sub><i>Small details. Clean design. Steady progress.</i></sub>
 <br><br>
 
 <h2>🛠️ Tech Stack</h2>
