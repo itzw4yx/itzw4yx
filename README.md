@@ -8,14 +8,11 @@
 
 <a href="https://github.com/itzw4yx"><img src="https://img.shields.io/badge/GitHub-itzw4yx-243b64?style=for-the-badge&logo=github&logoColor=white&labelColor=111827" alt="GitHub" /></a>
 <a href="https://github.com/itzw4yx?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-6366a0?style=for-the-badge&labelColor=111827" alt="Repositories" /></a>
+<img src="https://komarev.com/ghpvc/?username=itzw4yx&style=for-the-badge&color=243b64&labelColor=111827&label=VIEWS" alt="Profile views" />
 
 <br><br>
 
-<img width="100%" src="assets/stars.gif" alt="Falling blue stars" />
-
-<br><br>
-
-<img width="100%" src="assets/about.svg" alt="About me" />
+<h2>✨ About Me</h2>
 
 <table>
 <tr>
@@ -43,14 +40,10 @@ A junior developer who cares about how software<br>
 </table>
 
 <br>
-
-<img src="assets/rose.gif" width="260" alt="Blue rose" />
-<br>
 <sub><i>Small details. Clean design. Steady progress.</i></sub>
-
 <br><br>
 
-<img width="100%" src="assets/stack.svg" alt="Tech stack" />
+<h2>🛠️ Tech Stack</h2>
 
 <table>
 <tr>
@@ -80,6 +73,17 @@ A junior developer who cares about how software<br>
 </table>
 
 <br>
+
+<h2>📊 GitHub Stats</h2>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=itzw4yx&show_icons=true&bg_color=0d1117&title_color=8B8FD6&icon_color=6366a0&text_color=c9d1d9&border_color=243b64" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itzw4yx&layout=compact&bg_color=0d1117&title_color=8B8FD6&text_color=c9d1d9&border_color=243b64" alt="Top Languages" />
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=itzw4yx&background=0d1117&border=243b64&stroke=243b64&ring=6366a0&fire=8B8FD6&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=8B8FD6&sideLabels=8B8FD6&dates=8b949e" alt="GitHub Streak" />
+
+<br><br>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:243b64,100:6366a0&height=120&section=footer" alt="" />
 
