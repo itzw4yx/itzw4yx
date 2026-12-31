@@ -38,8 +38,8 @@ Refining the details in my projects.
 </tr>
 <tr>
 <td align="center"><b>Languages</b><br><br>
-<img src="https://skillicons.dev/icons?i=rust,py&theme=dark" alt="Rust and Python" />
-<br>Rust · Python
+<img src="https://skillicons.dev" alt="C++, Rust and Python" />
+<br>C++ · Rust · Python
 </td>
 <td align="center"><b>Infrastructure</b><br><br>
 <img src="https://skillicons.dev/icons?i=git,k8s&theme=dark" alt="Git and Kubernetes" />
