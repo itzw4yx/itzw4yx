@@ -11,7 +11,11 @@
 
 <br><br>
 
-<h2>About me</h2>
+<img width="100%" src="assets/stars.gif" alt="Falling blue stars" />
+
+<br><br>
+
+<img width="100%" src="assets/about.svg" alt="About me" />
 
 <table>
 <tr>
@@ -40,7 +44,13 @@ A junior developer who cares about how software<br>
 
 <br>
 
-<h2>Tech stack</h2>
+<img src="assets/rose.gif" width="260" alt="Blue rose" />
+<br>
+<sub><i>Small details. Clean design. Steady progress.</i></sub>
+
+<br><br>
+
+<img width="100%" src="assets/stack.svg" alt="Tech stack" />
 
 <table>
 <tr>
