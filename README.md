@@ -1,59 +1,76 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:243b64,100:6366a0&height=220&section=header&text=itzw4yx&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Web%20%26%20Desktop%20Developer&descSize=18&descAlignY=56&animation=fadeIn" alt="itzw4yx, web and desktop developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:243b64,100:6366a0&height=210&section=header&text=itzw4yx&fontSize=64&fontColor=ffffff&fontAlignY=38&animation=fadeIn" alt="itzw4yx" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=8B8FD6&center=true&vCenter=true&width=520&lines=Building+clean+interfaces;Writing+small+and+fast+desktop+tools;Learning+backend+systems+and+databases" alt="Building clean interfaces, desktop tools and backend skills" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=900&color=8B8FD6&center=true&vCenter=true&width=600&height=40&lines=Web+and+Desktop+Developer;Clean+interfaces%2C+smooth+experiences;Always+learning%2C+always+refining" alt="Web and Desktop Developer" />
 
-<br>
+<br><br>
 
-<a href="https://github.com/itzw4yx?tab=repositories"><img src="https://img.shields.io/badge/Repositories-243b64?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-<a href="https://github.com/itzw4yx?tab=followers"><img src="https://img.shields.io/github/followers/itzw4yx?style=for-the-badge&label=Followers&color=6366a0&labelColor=111827" alt="Followers" /></a>
+<a href="https://github.com/itzw4yx"><img src="https://img.shields.io/badge/GitHub-itzw4yx-243b64?style=for-the-badge&logo=github&logoColor=white&labelColor=111827" alt="GitHub" /></a>
+<a href="https://github.com/itzw4yx?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-6366a0?style=for-the-badge&labelColor=111827" alt="Repositories" /></a>
 
-</div>
+<br><br>
 
-<br>
-
-## About
+<h2>About me</h2>
 
 <table>
 <tr>
-<td valign="middle">
+<td width="520" valign="middle">
 
-Hi, I'm **itzw4yx**, a junior developer who cares about how software looks and how light it runs.
+<h3 align="center">Hi, I'm itzw4yx 👋</h3>
 
-- **Building:** web and desktop applications
-- **Exploring:** clean interfaces and smooth UI
-- **Studying:** backend systems and databases
-- **Focus:** refining the details in my projects
+<p align="center">
+A junior developer who cares about how software<br>
+<b>looks</b>, how it <b>feels</b> and how <b>light</b> it runs.
+</p>
+
+<p align="center">
+🖥️ Building web and desktop applications<br>
+🎨 Exploring clean interfaces and smooth UI<br>
+🗄️ Studying backend systems and databases<br>
+🔍 Refining the details in every project
+</p>
 
 </td>
-<td width="220" align="center">
-<img src="https://media1.tenor.com/m/syr0thZvyWQAAAAd/ryo-ryo-yamada.gif" width="200" height="200" alt="Ryo Yamada animation" />
+<td width="240" align="center" valign="middle">
+<img src="https://media1.tenor.com/m/syr0thZvyWQAAAAd/ryo-ryo-yamada.gif" width="220" height="220" alt="Ryo Yamada animation" />
 </td>
 </tr>
 </table>
 
-## Featured project
+<br>
 
-### Memory Killer
+<h2>Tech stack</h2>
 
-A compact RAM cleaner for Windows, written in **C++** with the Win32 API. It combines manual and automatic cleaning, game detection, a tray indicator and a multilingual interface in one small window.
-
-<p>
-<img src="https://img.shields.io/badge/C%2B%2B17-243b64?style=flat-square&logo=cplusplus&logoColor=white" alt="C++17" />
-<img src="https://img.shields.io/badge/Win32-243b64?style=flat-square" alt="Win32" />
-<img src="https://img.shields.io/badge/Windows%2010%20%7C%2011-243b64?style=flat-square" alt="Windows 10 and 11" />
-</p>
-
-## Technology stack
-
-| Area | Tools |
-|:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,cs,rust,py,js&theme=dark" height="42" alt="C++, C#, Rust, Python, JavaScript" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,tailwind&theme=dark" height="42" alt="React, HTML, Tailwind CSS" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,postgres&theme=dark" height="42" alt="Node.js, Express, PostgreSQL" /> |
-| **Infrastructure** | <img src="https://skillicons.dev/icons?i=git,github,kubernetes&theme=dark" height="42" alt="Git, GitHub, Kubernetes" /> |
+<table>
+<tr>
+<td width="380" align="center">
+<h4>Languages</h4>
+<img src="https://skillicons.dev/icons?i=cpp,cs,rust,py,js&theme=dark" height="44" alt="C++, C#, Rust, Python, JavaScript" />
+<br><sub>C++ · C# · Rust · Python · JavaScript</sub>
+</td>
+<td width="380" align="center">
+<h4>Frontend</h4>
+<img src="https://skillicons.dev/icons?i=react,html,tailwind&theme=dark" height="44" alt="React, HTML, Tailwind CSS" />
+<br><sub>React · HTML5 · Tailwind CSS</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<h4>Backend</h4>
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres&theme=dark" height="44" alt="Node.js, Express, PostgreSQL" />
+<br><sub>Node.js · Express · PostgreSQL</sub>
+</td>
+<td align="center">
+<h4>Infrastructure</h4>
+<img src="https://skillicons.dev/icons?i=git,github,kubernetes&theme=dark" height="44" alt="Git, GitHub, Kubernetes" />
+<br><sub>Git · GitHub · Kubernetes</sub>
+</td>
+</tr>
+</table>
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:243b64,100:6366a0&height=100&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:243b64,100:6366a0&height=120&section=footer" alt="" />
+
+</div>
